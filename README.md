@@ -22,6 +22,15 @@ submissions are graded on their energy usage. I mostly worked on the backend
 problems, error handling, unit and integration tests, and the first Docker
 image for compiling and timing submitted code.
 
+**CiviC compiler** (private course repo, available on request):
+a compiler for CiviC, a small C-like language, to bytecode for the CiviC
+virtual machine, written in C with flex and bison for the Compiler
+Construction course. It does context analysis, type checking, lowering of
+booleans and arrays, and code generation for function calls and multi-module
+programs, plus two optimisations (local optimisations and strength
+reduction). On our benchmark the local optimisations reduced executed
+instructions from 5415 to 3815.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/simon-plas-8027b3292/)
