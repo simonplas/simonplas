@@ -31,6 +31,9 @@ programs, plus two optimisations (local optimisations and strength
 reduction). On our benchmark the local optimisations reduced executed
 instructions from 5415 to 3815.
 
+**Relevant coursework:** Parallel Programming (CUDA), Computer Vision,
+Compiler Construction, Algorithms & Complexity.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/simon-plas-8027b3292/)
