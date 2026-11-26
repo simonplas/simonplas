@@ -20,8 +20,7 @@ a 12-person software engineering project, a platform where coding
 submissions are graded on their energy usage. I mostly worked on the backend
 (FastAPI, SQLModel, PostgreSQL): the endpoints for filtering and removing
 problems, error handling, unit and integration tests, and the first Docker
-image for compiling and timing submitted code
-([my pull requests](https://github.com/JoelvanIngen/Competitive-Green-Coding/pulls?q=is%3Apr+author%3Asimonplas)).
+image for compiling and timing submitted code.
 
 **CiviC compiler** (private course repo, available on request):
 a compiler for CiviC, a small C-like language, to bytecode for the CiviC
