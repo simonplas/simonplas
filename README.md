@@ -31,6 +31,13 @@ programs, plus two optimisations (local optimisations and strength
 reduction). On our benchmark the local optimisations reduced executed
 instructions from 5415 to 3815.
 
+**[dna-promoter-classification](https://github.com/simonplas/dna-promoter-classification)**
+(in progress): classifying human non-TATA promoter sequences from DNA, going
+from classical machine learning to CNNs and transformers. I am comparing the
+models on the same data and checking how much of the task can be solved by
+base composition alone, since the negative sequences come from gene bodies
+and are not GC-matched to the promoters.
+
 **Relevant coursework:** Parallel Programming (CUDA), Computer Vision,
 Compiler Construction, Algorithms & Complexity.
 
