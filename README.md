@@ -9,6 +9,12 @@ discovery.
 
 ## Projects
 
+**[dna-sequence-modelling](https://github.com/simonplas/dna-sequence-modelling)**
+(in progress): machine learning on regulatory DNA. I'm starting with
+classifying human promoter sequences (Genomic Benchmarks
+`human_nontata_promoters`), working up from simple baselines to CNNs in
+PyTorch, and checking how much of the task base composition alone explains.
+
 **[freecad-gmsh-febio-pipeline](https://github.com/simonplas/freecad-gmsh-febio-pipeline)**:
 my BSc thesis. A Python pipeline that connects FreeCAD, Gmsh and FEBio, so a
 finite element simulation runs from geometry parameters to results without
